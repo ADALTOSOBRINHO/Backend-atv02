@@ -5,6 +5,7 @@
 //execute node server.js para ver a respota
 // baixar a extensão thunder client para ver a resposta no terminal
 //http://localhost:3000/users
+//teste
 //node --whatch server.js para reiniciar o server automaticamente
 import express, { request, response } from 'express'
 const app = express()
